@@ -47,6 +47,22 @@ Some projects I'm working on include:
 - Sky Hopper – A browser-based game project.
 - Roomoraa – A student project developed around a hackathon problem statement.
 
+Achievements & Community Involvement
+
+- 🚀 **BPUT Hackathon 2026** — Participated with Team HackHive's, working on an innovative technology solution.
+- 💡 **ODYSSEY 2026** — Participated in a 24-hour inter-college hackathon at BCET.
+- 🤖 **Agentic & Generative AI Workshop** — Attended a two-day offline workshop at IIT Bhubaneswar.
+- 🌐 **GDG DevFest Bhubaneswar** — Participated in a developer community event.
+- 📊 **Deloitte Data Analytics Job Simulation** — Completed practical tasks in Data Analysis and Forensic Technology.
+- 🧠 **TCS iON Career Edge** — Completed Generative AI Essentials.
+- 🔧 **Robotics Workshop** — Explored Arduino-based robotics and obstacle-detection systems.
+
+🤝 Leadership & Community
+
+- Social Media Manager — Jhadeswar Engineering College (Official LinkedIn).
+- Interested in building student developer communities.
+- Passionate about collaborative learning, hackathons and knowledge sharing.
+- Exploring opportunities to contribute to open-source projects.
 
 🎯 Current Learning Goals
 
