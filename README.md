@@ -1,4 +1,4 @@
-Hi👋, I'm Punit Behera
+Hi👋, I'm Punit Beher
 
 B.Tech CSE Student | Aspiring Software Developer | AI & Technology Enthusiast
 
